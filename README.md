@@ -1,20 +1,28 @@
 
 <div align="center">
 
+
+
+**Software Engineer · Backend · Full Stack · Cybersecurity**
+
+Building projects, learning technologies, and documenting the journey.
+
+[**Portfolio**](https://pratikraj.website) · [**Inkwell**](https://inkwell.anovid.com) · [**GitHub**](https://github.com/pratik20gb)
+
+</div>
+
+---
+
+### Featured Work
+
+<div align="center">
+
 <a href="https://pratikraj.website">
-  <img src="./new-portfolio-cover.png" width="100%" alt="My Portfolio">
+  <img src="./new-portfolio-cover.png" width="100%" alt="Portfolio Preview">
 </a>
 
-<!-- <a href="https://github.com/pratik20gb/TatkalX">
-  <img src="./tatkalx-cover.png" width="100%" alt="TatkalX">
-</a> -->
-
- <a href="https://linkmines.store">
-  <img src="./linkmines-cover.png" width="100%" alt="Linkmines">
-</a> 
-
 <a href="https://inkwell.anovid.com">
-  <img src="./inkwell-cover.png" width="100%" alt="Inkwell">
+  <img src="./inkwell-cover.png" width="100%" alt="Inkwell Preview">
 </a>
 
 </div>
