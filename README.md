@@ -7,7 +7,7 @@
 
 Building projects, learning technologies, and documenting the journey.
 
-[**Portfolio**](https://pratikraj.website) · [**Inkwell**](https://inkwell.anovid.com) · [**GitHub**](https://github.com/pratik20gb)
+[**Portfolio**](https://pratikraj.website) · [**Inkwell**](https://github.com/pratik20gb/inkwell) · [**GitHub**](https://github.com/pratik20gb)
 
 </div>
 
@@ -21,7 +21,7 @@ Building projects, learning technologies, and documenting the journey.
   <img src="./new-portfolio-cover.png" width="100%" alt="Portfolio Preview">
 </a>
 
-<a href="https://inkwell.anovid.com">
+<a href="https://github.com/pratik20gb/inkwell">
   <img src="./inkwell-cover.png" width="100%" alt="Inkwell Preview">
 </a>
 
