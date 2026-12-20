@@ -11,8 +11,7 @@ Building projects, learning technologies, and documenting the journey.
 
 </div>
 
----
-
+<!-- 
 ### Featured Work
 
 <div align="center">
@@ -25,4 +24,4 @@ Building projects, learning technologies, and documenting the journey.
   <img src="./inkwell-cover.png" width="100%" alt="Inkwell Preview">
 </a>
 
-</div>
+</div> -->
