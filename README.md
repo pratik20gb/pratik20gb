@@ -7,7 +7,7 @@
 
 Building projects, learning technologies, and documenting the journey.
 
-[**Portfolio**](https://pratikraj.website) · [**Inkwell**](https://github.com/pratik20gb/inkwell) · [**GitHub**](https://github.com/pratik20gb)
+[**Portfolio**](https://pratikraj.website) · [**Projects**](https://my-projects-pratik20gb.vercel.app/) 
 
 </div>
 
